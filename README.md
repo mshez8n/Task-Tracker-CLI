@@ -1,5 +1,5 @@
 # Task-Tracker-CLI
-It essentially is a to do list where you can add, delete, update and all. see readme for more explanation on code
+Its really just is a to do list where you can add, delete, update and all. see readme for more explanation on code
 
 
 Im doing this one project just to see and level up my skills 
